@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=VentaDelDia
+comment0.text=\r\n\ Esta\ clase\ representa\ el\ total\ de\ ventas\ realizadas\ en\ el\ d\u00EDa.\r\n\ Cada\ venta\ del\ d\u00EDa\ queda\ determinada\ por\ la\ fecha\ de\ la\ venta\ y\ una\ lista\ de\ los\ boletos\ vendidos\r\n\ @version\ 1,\ 23/9/2025\r\n\ @author\ Ismael\ Soto\r\n
+comment1.params=
+comment1.target=VentaDelDia()
+comment1.text=\r\n\ Crea\ una\ venta\ del\ d\u00EDa\ a\ partir\ de\ la\ fecha\ del\ sistema\ y\ una\ lista\ de\ arreglo\ con\ los\ boletos\ asignados\ a\ la\ lista\r\n
+comment2.params=boleto
+comment2.target=void\ registrarVentaBoleto(BoletoMuseo)
+comment2.text=\r\n\ A\u00F1ade\ un\ boleto\ al\ arreglo\ de\ lista\ \r\n\ @param\ boleto\ Boleto\ de\ visita\ al\ museo\r\n
+comment3.params=
+comment3.target=double\ calcularTotalVentaDelDia()
+comment3.text=\r\n\ Calcula\ el\ total\ de\ boletos\ vendidos\ en\ el\ d\u00EDa\r\n\ @return\ cantidad\ de\ boletos\ vendidos\r\n
+comment4.params=
+comment4.target=java.lang.String\ establecerFechaDeLaVenta()
+comment4.text=\r\n\ Establece\ la\ fecha\ de\ la\ venta\ con\ la\ fecha\ del\ sistema\r\n\ @return\ fecha\ actual\ del\ sistema\r\n
+comment5.params=
+comment5.target=java.lang.String\ toString()
+comment5.text=\r\n\ Consulta\ de\ los\ datos\ relacionados\ a\ la\ venta\ del\ d\u00EDa\r\n\ @return\ fecha\ de\ la\ venta,\ cantidad\ de\ boletos,\ total\ de\ la\ venta\ y\ la\ lista\ de\ arreglo\ con\ los\ boletos,\ cada\ uno\ con\ su\ numero\ y\ precio\r\n
+numComments=6

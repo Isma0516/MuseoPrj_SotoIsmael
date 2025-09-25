@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Persona
+comment0.text=\r\n\ Esta\ clase\ representa\ a\ una\ persona\ que\ este\ relacionada\ con\ el\ museo.\r\n\ Cada\ persona\ queda\ determinada\ por\ un\ nombre,\ identificaci\u00F3n\ y\ otro\ objeto\ BoletoMuseo\r\n\ @version\ 1,\ 21/9/2025\r\n\ @author\ Ismael\ Soto\r\n
+comment1.params=nombre\ ident
+comment1.target=Persona(java.lang.String,\ java.lang.String)
+comment1.text=\r\n\ Crea\ una\ persona\ a\ partir\ de\ sus\ datos\ \r\n\ @param\ nombre\ Nombre\ de\ la\ persona\ que\ visita\ el\ museo\r\n\ @param\ ident\ Identificaci\u00F3n\ de\ la\ persona\ que\ visita\ el\ museo\r\n
+comment2.params=nombre
+comment2.target=Persona(java.lang.String)
+comment2.text=\r\n\ Crea\ una\ persona\ a\ partir\ de\ su\ nombre\r\n\ @param\ nombre\ Nombre\ de\ la\ persona\ que\ visita\ el\ museo\r\n
+comment3.params=pIdentificacion
+comment3.target=void\ setIdentificacion(java.lang.String)
+comment3.text=\r\n\ Cambiar\ o\ ingresar\ la\ identificaci\u00F3n\ de\ la\ persona\r\n\ @param\ pIdentificacion\ identificacion\ de\ la\ persona\r\n
+comment4.params=pMiBoleto
+comment4.target=void\ asignarBoleto(BoletoMuseo)
+comment4.text=\r\n\ Asignar\ un\ boleto\ asociado\ a\ la\ persona\r\n\ @param\ pMiBoleto\ Boleto\ que\ se\ asociara\ a\ la\ persona\r\n
+comment5.params=
+comment5.target=int\ consultarMiNumeroDeBoleto()
+comment5.text=\r\n\ Consulta\ del\ boleto\ asociado\ a\ la\ persona\r\n\ @return\ n\u00FAmero\ de\ boleto\ asociado\ a\ la\ persona\r\n
+comment6.params=
+comment6.target=java.lang.String\ toString()
+comment6.text=\r\n\ Consulta\ de\ los\ datos\ relacionados\ a\ la\ persona\r\n\ @return\ nombre,\ identificaci\u00F3n\ y\ boletos\ asignados\ a\ la\ persona\r\n
+numComments=7
